@@ -42,7 +42,7 @@ public class Futil {
             }
 
         } catch (IOException e) {
-            System.err.println("Błąd: " + e.getMessage());
+            System.err.println("Błąd zapisu: " + e.getMessage());
         }
     }
 }
